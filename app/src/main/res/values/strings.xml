@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SRK</string>
+    <string name="title_activity_signup_screen">SignupScreen</string>
+</resources>
